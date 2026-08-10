@@ -1,28 +1,48 @@
 <div align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:050816,35:111827,70:4f46e5,100:7c3aed&text=Jorge%20Allan&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20Developer%20%E2%80%A2%20Java%20%2B%20Spring%20Boot%20%7C%20TypeScript%20%2B%20Next.js&descAlignY=60&descSize=17&animation=fadeIn" alt="Jorge Allan" />
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:050816,35:111827,70:4f46e5,100:7c3aed&text=Jorge%20Allan&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20Developer%20%E2%80%A2%20Java%20%2B%20Spring%20Boot%20%7C%20TypeScript%20%2B%20Next.js&descAlignY=60&descSize=17&animation=fadeIn" />
+  <br />
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1000&color=8B5CF6&center=true&vCenter=true&width=850&lines=Full+Stack+Developer+%F0%9F%92%BB;Java+%2B+Spring+Boot+%E2%9A%99%EF%B8%8F;TypeScript+%2B+Next.js+%E2%9A%A1;Spec-Driven+Development+%F0%9F%93%90;Building+clean%2C+secure+and+maintainable+software" alt="Typing SVG" />
-</a>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1000&color=8B5CF6&center=true&vCenter=true&width=850&lines=Full+Stack+Developer;Java+%2B+Spring+Boot;TypeScript+%2B+Next.js;Spec-Driven+Development;Building+clean%2C+secure+and+maintainable+software" alt="Typing animation" />
 
-<br/>
+<br /><br />
 
-
-
+  <a href="https://github.com/euAllanDev">
+    <img src="https://img.shields.io/badge/GitHub-euAllanDev-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="https://portifolio-dev-allan.onrender.com/#hero">
+    <img src="https://img.shields.io/badge/Portfolio-Visit-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+  </a>
+  <a href="mailto:jorgeallandev@gmail.com">
+    <img src="https://img.shields.io/badge/Email-jorgeallandev%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
 </div>
 
-About Me
+<hr />
 
-I'm Jorge Allan, a Full Stack Developer currently studying Analysis and Systems Development at IFPB.
+<h2>About Me</h2>
 
-My focus is building modern web applications with strong attention to architecture, maintainability, security and user experience.
+<p>
+  I'm <strong>Jorge Allan</strong>, a Full Stack Developer currently studying
+  <strong>Analysis and Systems Development at IFPB</strong>.
+</p>
 
-I enjoy working across the stack, especially with Java + Spring Boot on the backend and TypeScript + Next.js on the frontend.
+<p>
+  My focus is building modern web applications with strong attention to
+  <strong>architecture, maintainability, security and user experience</strong>.
+</p>
 
-Lately, I've been deepening my work with Spec-Driven Development (SDD), API contracts, technical documentation and well-defined software architecture.
+<p>
+  I enjoy working across the stack, especially with <strong>Java + Spring Boot</strong>
+  on the backend and <strong>TypeScript + Next.js</strong> on the frontend.
+</p>
 
-const jorge = {
+<p>
+  I've also been deepening my work with <strong>Spec-Driven Development (SDD)</strong>,
+  API contracts, technical documentation and well-defined software architecture.
+</p>
+
+<pre><code>const jorge = {
   role: "Full Stack Developer",
   education: "ADS @ IFPB",
   backend: ["Java", "Spring Boot", "Node.js", "Express"],
@@ -30,133 +50,98 @@ const jorge = {
   databases: ["PostgreSQL", "Redis", "Prisma"],
   practices: ["SDD", "REST APIs", "JWT", "Docker", "Git/GitHub"],
   mindset: "Build software that is clear, secure and easy to evolve."
-};
+};</code></pre>
 
-Tech Stack
+<hr />
+
+<h2>Tech Stack</h2>
 
 <div align="center">
+  <h3>Languages</h3>
+  <img src="https://skillicons.dev/icons?i=java,ts,js,html,css&theme=dark" alt="Languages" />
 
-Languages
+  <h3>Frontend</h3>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind&theme=dark" alt="Frontend" />
 
-<img src="https://skillicons.dev/icons?i=java,ts,js,html,css&theme=dark" />
+  <h3>Backend</h3>
+  <img src="https://skillicons.dev/icons?i=spring,nodejs,express&theme=dark" alt="Backend" />
 
-Frontend
+  <h3>Databases</h3>
+  <img src="https://skillicons.dev/icons?i=postgres,redis,prisma&theme=dark" alt="Databases" />
 
-<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind&theme=dark" />
-
-Backend
-
-<img src="https://skillicons.dev/icons?i=spring,nodejs,express&theme=dark" />
-
-Databases
-
-<img src="https://skillicons.dev/icons?i=postgres,redis,prisma&theme=dark" />
-
-DevOps & Tools
-
-<img src="https://skillicons.dev/icons?i=docker,git,github,npm,maven,postman,vscode&theme=dark" />
-
+  <h3>DevOps &amp; Tools</h3>
+  <img src="https://skillicons.dev/icons?i=docker,git,github,npm,maven,postman,vscode&theme=dark" alt="DevOps and tools" />
 </div>
 
-Skills
+<hr />
+
+<h2>Skills</h2>
 
 <table>
-<tr>
-<td width="50%" valign="top">
-
-Backend & Architecture
-
-REST API development
-
-Java + Spring Boot
-
-Node.js + Express
-
-JWT authentication
-
-Data modeling
-
-API contracts
-
-Hexagonal Architecture
-
-Separation of business rules
-
-Secure application design
-
-</td>
-<td width="50%" valign="top">
-
-Frontend & Product
-
-React
-
-Next.js
-
-TypeScript
-
-Tailwind CSS
-
-Component-based UI
-
-API integration
-
-Responsive interfaces
-
-UI organization
-
-User experience thinking
-
-</td>
-</tr>
-
-<tr>
-<td width="50%" valign="top">
-
-Databases & Infrastructure
-
-PostgreSQL
-
-SQL modeling
-
-Redis
-
-Prisma ORM
-
-Docker
-
-Docker Compose
-
-Local development environments
-
-</td>
-<td width="50%" valign="top">
-
-Development Practices
-
-Spec-Driven Development
-
-Technical documentation
-
-Requirements organization
-
-Git & GitHub
-
-Version control workflows
-
-Clean project structure
-
-Maintainability
-
-Human-reviewed AI-assisted development
-
-</td>
-</tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Backend &amp; Architecture</h3>
+      <ul>
+        <li>REST API development</li>
+        <li>Java + Spring Boot</li>
+        <li>Node.js + Express</li>
+        <li>JWT authentication</li>
+        <li>Data modeling</li>
+        <li>API contracts</li>
+        <li>Hexagonal Architecture</li>
+        <li>Separation of business rules</li>
+        <li>Secure application design</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Frontend &amp; Product</h3>
+      <ul>
+        <li>React</li>
+        <li>Next.js</li>
+        <li>TypeScript</li>
+        <li>Tailwind CSS</li>
+        <li>Component-based UI</li>
+        <li>API integration</li>
+        <li>Responsive interfaces</li>
+        <li>UI organization</li>
+        <li>User experience thinking</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Databases &amp; Infrastructure</h3>
+      <ul>
+        <li>PostgreSQL</li>
+        <li>SQL modeling</li>
+        <li>Redis</li>
+        <li>Prisma ORM</li>
+        <li>Docker</li>
+        <li>Docker Compose</li>
+        <li>Local development environments</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Development Practices</h3>
+      <ul>
+        <li>Spec-Driven Development</li>
+        <li>Technical documentation</li>
+        <li>Requirements organization</li>
+        <li>Git &amp; GitHub</li>
+        <li>Version control workflows</li>
+        <li>Clean project structure</li>
+        <li>Maintainability</li>
+        <li>Human-reviewed AI-assisted development</li>
+      </ul>
+    </td>
+  </tr>
 </table>
 
-Development Mindset
+<hr />
 
-Understand the problem
+<h2>Development Mindset</h2>
+
+<pre><code>Understand the problem
         ↓
 Define requirements
         ↓
@@ -170,85 +155,91 @@ Test and validate
         ↓
 Review
         ↓
-Improve
+Improve</code></pre>
 
-I like working with a development process where code, architecture and documentation evolve together.
-
-My goal is not only to make something work, but to make it understandable, maintainable and predictable.
-
-Projects
-
-<div align="center">
-
-<a href="https://github.com/euAllanDev/Orion-Vault">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=euAllanDev&repo=Orion-Vault&theme=tokyonight&hide_border=true&bg_color=0D1117" />
-</a>
-
-<a href="https://github.com/euAllanDev/OrionTask">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=euAllanDev&repo=OrionTask&theme=tokyonight&hide_border=true&bg_color=0D1117" />
-</a>
-
-<a href="https://github.com/euAllanDev/IFConnected">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=euAllanDev&repo=IFConnected&theme=tokyonight&hide_border=true&bg_color=0D1117" />
-</a>
-
-</div>
-
-<p align="center">
-  Selected projects exploring full stack development, software architecture, local-first applications and scalable systems.
+<p>
+  I like working with a development process where
+  <strong>code, architecture and documentation evolve together</strong>.
 </p>
 
-GitHub Stats
+<p>
+  My goal is not only to make something work, but to make it
+  <strong>understandable, maintainable and predictable</strong>.
+</p>
+
+<hr />
+
+<h2>Projects</h2>
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <h3>Orion Vault</h3>
+      <p>Local-first workspace for Markdown knowledge with AI-assisted workflows.</p>
+      <p><strong>TypeScript · Node.js · Electron</strong></p>
+      <a href="https://github.com/euAllanDev/Orion-Vault">View repository</a>
+    </td>
+    <td width="33%" valign="top">
+      <h3>OrionTask</h3>
+      <p>Technical support SaaS focused on architecture, security and maintainability.</p>
+      <p><strong>Java · Spring Boot · PostgreSQL</strong></p>
+      <a href="https://github.com/euAllanDev/OrionTask">View repository</a>
+    </td>
+    <td width="33%" valign="top">
+      <h3>IFConnected</h3>
+      <p>Academic social network with geolocation and polyglot persistence.</p>
+      <p><strong>Spring Boot · Next.js · PostgreSQL</strong></p>
+      <a href="https://github.com/euAllanDev/IFConnected">View repository</a>
+    </td>
+  </tr>
+</table>
+
+<hr />
+
+<h2>Education</h2>
+
+<p>
+  <strong>Instituto Federal da Paraíba — IFPB</strong><br />
+  Analysis and Systems Development<br />
+  2023 — 2026 · In progress
+</p>
+
+<hr />
+
+<h2>Soft Skills</h2>
 
 <div align="center">
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=euAllanDev&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D1117"/>
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=euAllanDev&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0D1117"/>
-
-<br/><br/>
-
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=euAllanDev&theme=tokyo-night&hide_border=true&area=true" />
-
+  <img src="https://img.shields.io/badge/Teamwork-7C3AED?style=for-the-badge" alt="Teamwork" />
+  <img src="https://img.shields.io/badge/Clear_Communication-4F46E5?style=for-the-badge" alt="Communication" />
+  <img src="https://img.shields.io/badge/Proactivity-2563EB?style=for-the-badge" alt="Proactivity" />
+  <img src="https://img.shields.io/badge/Analytical_Thinking-0891B2?style=for-the-badge" alt="Analytical Thinking" />
+  <img src="https://img.shields.io/badge/Adaptability-0F766E?style=for-the-badge" alt="Adaptability" />
 </div>
 
-Education
+<hr />
 
-Instituto Federal da Paraíba — IFPBAnalysis and Systems Development2023 — 2026 • In progress
-
-Soft Skills
+<h2>Let's Connect</h2>
 
 <div align="center">
+  <a href="mailto:jorgeallandev@gmail.com">
+    <img src="https://img.shields.io/badge/Email_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <a href="https://github.com/euAllanDev">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="https://portifolio-dev-allan.onrender.com/#hero">
+    <img src="https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+  </a>
 
+<br /><br />
 
-
+  <img src="https://komarev.com/ghpvc/?username=euAllanDev&label=Profile%20views&color=7c3aed&style=for-the-badge" alt="Profile views" />
 </div>
 
-Let's Connect
+<br />
 
 <div align="center">
-
-<a href="mailto:jorgeallandev@gmail.com">
-  <img src="https://img.shields.io/badge/Email_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
-<a href="https://github.com/euAllanDev">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-<a href="https://portifolio-dev-allan.onrender.com/#hero">
-  <img src="https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" />
-</a>
-
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=euAllanDev&label=Profile%20views&color=7c3aed&style=for-the-badge" />
-
-</div>
-
-<br/>
-
-<div align="center">
-
-Build with purpose. Document with clarity. Evolve with confidence.
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:7c3aed,50:4f46e5,100:050816" />
-
+  <strong>Build with purpose. Document with clarity. Evolve with confidence.</strong>
+  <br /><br />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:7c3aed,50:4f46e5,100:050816" alt="Footer" />
 </div>
