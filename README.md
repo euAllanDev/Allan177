@@ -170,17 +170,57 @@ Projects
 
 <div align="center">
 
-<a href="https://github.com/euAllanDev/Orion-Vault">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=euAllanDev&repo=Orion-Vault&theme=tokyonight&hide_border=true&bg_color=0D1117" />
-</a>
+<table>
+<tr>
+<td width="33%" valign="top">
 
-<a href="https://github.com/euAllanDev/OrionTask">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=euAllanDev&repo=OrionTask&theme=tokyonight&hide_border=true&bg_color=0D1117" />
-</a>
+### Orion Vault
 
-<a href="https://github.com/euAllanDev/IFConnected">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=euAllanDev&repo=IFConnected&theme=tokyonight&hide_border=true&bg_color=0D1117" />
-</a>
+Local-first workspace for Markdown knowledge with AI-assisted workflows.
+
+**Stack**
+
+![TypeScript](https://img.shields.io/badge/TypeScript-111827?style=flat-square&logo=typescript&logoColor=3178C6)
+![Node.js](https://img.shields.io/badge/Node.js-111827?style=flat-square&logo=nodedotjs&logoColor=339933)
+![Electron](https://img.shields.io/badge/Electron-111827?style=flat-square&logo=electron&logoColor=47848F)
+
+[View repository](https://github.com/euAllanDev/Orion-Vault)
+
+</td>
+
+<td width="33%" valign="top">
+
+### OrionTask
+
+Technical support SaaS focused on architecture, security and maintainability.
+
+**Stack**
+
+![Java](https://img.shields.io/badge/Java-111827?style=flat-square&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-111827?style=flat-square&logo=springboot&logoColor=6DB33F)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-111827?style=flat-square&logo=postgresql&logoColor=4169E1)
+
+[View repository](https://github.com/euAllanDev/OrionTask)
+
+</td>
+
+<td width="33%" valign="top">
+
+### IFConnected
+
+Academic social network with geolocation and polyglot persistence.
+
+**Stack**
+
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-111827?style=flat-square&logo=springboot&logoColor=6DB33F)
+![Next.js](https://img.shields.io/badge/Next.js-111827?style=flat-square&logo=nextdotjs&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-111827?style=flat-square&logo=postgresql&logoColor=4169E1)
+
+[View repository](https://github.com/euAllanDev/IFConnected)
+
+</td>
+</tr>
+</table>
 
 </div>
 
@@ -192,8 +232,7 @@ GitHub Stats
 
 <div align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=euAllanDev&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D1117"/>
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=euAllanDev&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0D1117"/>
+
 
 <br/><br/>
 
