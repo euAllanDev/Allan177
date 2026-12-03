@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="260" viewBox="0 0 600 260">
+<defs>
+  <linearGradient id="bd" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff2a6d"/><stop offset="1" stop-color="#05d9e8"/></linearGradient>
+  <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#13072b"/><stop offset="1" stop-color="#05010d"/></linearGradient>
+  <filter id="glow" x="-20%" y="-50%" width="140%" height="200%">
+  <feGaussianBlur stdDeviation="4" result="b"/>
+  <feMerge><feMergeNode in="b"/><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+</filter><pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse">
+  <rect width="4" height="2" fill="#000" opacity="0.28"/>
+</pattern>
+  <filter id="soft" x="-10%" y="-50%" width="120%" height="200%"><feGaussianBlur stdDeviation="2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<style>
+  .run{animation:run 4s linear infinite} @keyframes run{to{stroke-dashoffset:-1720}}
+  .t{animation:fl 8s infinite} @keyframes fl{0%,93%,97%,100%{opacity:1} 95%{opacity:.4}}
+</style>
+<path d="M22 2 H598 V238 L578 258 H2 V22 Z" fill="url(#bg)" stroke="url(#bd)" stroke-width="2"/>
+<path d="M22 2 H598 V238 L578 258 H2 V22 Z" fill="none" stroke="#f5f3ff" stroke-width="3" stroke-dasharray="90 1720" class="run" filter="url(#glow)"/>
+<g font-family="'JetBrains Mono','Fira Code','Cascadia Code',Consolas,'Courier New',monospace">
+  <text x="28" y="40" font-size="13" font-weight="700" letter-spacing="2" fill="#ff2a6d">[ PROJECT_03 ]</text>
+  <rect x="500" y="22" width="72" height="26" fill="none" stroke="#05d9e8" stroke-width="1.5"/>
+  <text x="536.0" y="40" text-anchor="middle" font-size="12" font-weight="800" fill="#05d9e8">ONLINE</text>
+  <text x="28" y="86" font-size="31" font-weight="800" fill="#f5f3ff" filter="url(#soft)" class="t">OrionTask</text>
+  <text x="28" y="124" font-size="15" fill="#c4b5fd">Technical support SaaS focused on architecture,</text><text x="28" y="147" font-size="15" fill="#c4b5fd">security and maintainability.</text>
+  <rect x="28" y="186" width="56" height="28" fill="#120830" stroke="#05d9e8" stroke-width="1.2"/><text x="56" y="205" text-anchor="middle" font-size="13" font-weight="700" fill="#05d9e8">Java</text><rect x="93.6" y="186" width="114" height="28" fill="#120830" stroke="#05d9e8" stroke-width="1.2"/><text x="151" y="205" text-anchor="middle" font-size="13" font-weight="700" fill="#05d9e8">Spring Boot</text><rect x="218.0" y="186" width="106" height="28" fill="#120830" stroke="#05d9e8" stroke-width="1.2"/><text x="271" y="205" text-anchor="middle" font-size="13" font-weight="700" fill="#05d9e8">PostgreSQL</text>
+  <text x="572" y="242" text-anchor="end" font-size="12" font-weight="700" fill="#ff2a6d">→ OPEN_REPO</text>
+</g>
+<path d="M22 2 H598 V238 L578 258 H2 V22 Z" fill="url(#scan)" opacity="0.5"/>
+</svg>

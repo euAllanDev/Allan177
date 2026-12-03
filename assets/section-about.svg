@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="84" viewBox="0 0 1200 84">
+<defs><filter id="glow" x="-20%" y="-50%" width="140%" height="200%">
+  <feGaussianBlur stdDeviation="3" result="b"/>
+  <feMerge><feMergeNode in="b"/><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+</filter></defs>
+<style>
+  .gl{animation:gl 6s infinite} @keyframes gl{0%,90%,100%{transform:translate(0,0);opacity:0} 91%{transform:translate(-4px,1px);opacity:.9} 93%{transform:translate(4px,-1px);opacity:.9} 95%{opacity:0}}
+  .cur{animation:b 1s steps(2,start) infinite} @keyframes b{to{visibility:hidden}}
+</style>
+<polygon points="0,14 98,14 112,28 112,64 14,64 0,50" fill="#ff2a6d"/>
+<text x="56" y="49" text-anchor="middle" font-family="'JetBrains Mono','Fira Code','Cascadia Code',Consolas,'Courier New',monospace" font-size="24" font-weight="800" fill="#05010d">01</text>
+<text x="132" y="48" font-family="'JetBrains Mono','Fira Code','Cascadia Code',Consolas,'Courier New',monospace" font-size="32" font-weight="800" letter-spacing="4" fill="#05d9e8" class="gl">ABOUT_ME</text>
+<text x="132" y="48" font-family="'JetBrains Mono','Fira Code','Cascadia Code',Consolas,'Courier New',monospace" font-size="32" font-weight="800" letter-spacing="4" fill="#f5f3ff" filter="url(#glow)">ABOUT_ME</text>
+<text x="132" y="74" font-family="'JetBrains Mono','Fira Code','Cascadia Code',Consolas,'Courier New',monospace" font-size="14" fill="#8b7fb8">&gt; cat ./about.md<tspan fill="#ff2a6d" class="cur"> █</tspan></text>
+<line x1="346" y1="38" x2="1190" y2="38" stroke="#7c3aed" stroke-width="2" opacity="0.7"/>
+<line x1="1140" y1="38" x2="1190" y2="38" stroke="#ff2a6d" stroke-width="4"/>
+<rect y="35" width="40" height="6" fill="#05d9e8" filter="url(#glow)"><animate attributeName="x" values="346;1100;346" dur="5s" repeatCount="indefinite" calcMode="spline" keyTimes="0;0.5;1" keySplines="0.6 0 0.4 1;0.6 0 0.4 1"/></rect>
+</svg>
