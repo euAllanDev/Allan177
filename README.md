@@ -61,7 +61,7 @@
 <tr>
 <td width="50%" valign="top">
 
-#### ⚡ `BACKEND // ARCHITECTURE`
+####  `BACKEND // ARCHITECTURE`
 
 ```diff
 + REST API development
@@ -77,7 +77,7 @@
 </td>
 <td width="50%" valign="top">
 
-#### 🎛️ `FRONTEND // PRODUCT`
+####  `FRONTEND // PRODUCT`
 
 ```diff
 + React + Next.js
@@ -95,7 +95,7 @@
 <tr>
 <td width="50%" valign="top">
 
-#### 🗄️ `DATA // INFRA`
+####  `DATA // INFRA`
 
 ```diff
 + PostgreSQL & SQL modeling
@@ -108,7 +108,7 @@
 </td>
 <td width="50%" valign="top">
 
-#### 🤖 `PRACTICES // AI`
+####  `PRACTICES // AI`
 
 ```diff
 + Spec-Driven Development
