@@ -151,7 +151,7 @@
 <img src="./assets/section-activity.svg" width="100%" alt="06 — Activity log" />
 
 <div align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=euAllanDev&bg_color=05010d&color=05d9e8&line=ff2a6d&point=f9f002&area_color=ff2a6d&title_color=f5f3ff&area=true&hide_border=true&custom_title=%2F%2F%20CONTRIBUTION%20SIGNAL" alt="Contribution graph" />
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=euAllanDev&bg_color=05010d&color=05d9e8&line=ff2a6d&point=f9f002&area_color=ff2a6d&area=true&hide_border=true" alt="Contribution graph" />
 </div>
 
 <img src="./assets/section-connect.svg" width="100%" alt="07 — Connect" />
