@@ -151,9 +151,8 @@
 <img src="./assets/section-activity.svg" width="100%" alt="06 — Activity log" />
 
 <div align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=euAllanDev&theme=tokyo-night&hide_border=true&area=true" alt="Contribution graph" />
+  <img width="100%" src="./dist/snake-neon.svg" alt="Neon snake eating the contribution grid" />
 </div>
-
 <img src="./assets/section-connect.svg" width="100%" alt="07 — Connect" />
 
 <div align="center">
